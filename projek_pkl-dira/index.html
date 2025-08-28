@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT. Samick Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Supaya Google Maps responsif */
+        .map-responsive {
+            position: relative;
+            overflow: hidden;
+            padding-top: 56.25%; /* rasio 16:9 */
+        }
+        .map-responsive iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>SAMICK</h1>
+                <span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#about">Tentang Kami</a></li>
+                <li><a href="#products">Produk</a></li>
+                <li><a href="#process">Proses</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p>Menyediakan produk manufaktur dengan standar internasional sejak 1992</p>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>Tentang Perusahaan</h2>
+            <div class="about-grid">
+                <div class="about-content">
+                    <h3>Filosofi PT.Samick</h3>
+                    <p>Samick dalam bahasa Korea berarti "tiga manfaat", melambangkan bagaimana Samick ingin memberi manfaat tidak hanya bagi perusahaan itu sendiri, tetapi juga untuk para pemangku kepentingan, meningkatkan ekonomi masyarakat dan bermanfaat bagi negara.
+                    <br><br>
+                    Melalui musik sebagai bahasa universal, Samick bertekad untuk meningkatkan kualitas kehidupan manusia.</p>
+                    
+                    <div class="achievements">
+                        <div class="achievement-item">
+                            <i class="fas fa-industry"></i>
+                            <span>30</span>
+                            <p>Tahun Pengalaman</p>
+                        </div>
+                        <div class="achievement-item">
+                            <i class="fas fa-users"></i>
+                            <span>200+</span>
+                            <p>Karyawan Profesional</p>
+                        </div>
+                        <div class="achievement-item">
+                            <i class="fas fa-globe-asia"></i>
+                            <span>50+</span>
+                            <p>Klien Nasional & Internasional</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="asset/logosamick.png" alt="Gedung pabrik PT. Samick Produksi dengan fasilitas modern dan lingkungan hijau">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="products-section">
+        <div class="container">
+            <h2>Produk Kami</h2>
+            <p>Kami menyediakan berbagai produk berkualitas untuk kebutuhan industri Anda</p>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="asset/gitarsamick1.png" alt="Gitar Samick produksi pabrik">
+                    </div>
+                    <div class="product-info">
+                        <h3>Gitar</h3>
+                        <p>Komponen presisi untuk berbagai jenis mesin industri dengan toleransi ketat</p>
+                        <a href="gitar.html" class="product-button">Detail Produk</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="asset/piano.png" alt="Piano Samick produksi pabrik">
+                    </div>
+                    <div class="product-info">
+                        <h3>Piano</h3>
+                        <p>Produk logam hasil proses cetakan dengan berbagai ukuran dan bentuk</p>
+                        <a href="piano.html" class="product-button">Detail Produk</a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="asset/sauna.png" alt="Produk sauna Samick">
+                    </div>
+                    <div class="product-info">
+                        <h3>Sauna</h3>
+                        <p>Perlengkapan pendukung operasional industri yang tahan lama</p>
+                        <a href="sauna.html" class="product-button">Detail Produk</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="process-section">
+        <div class="container">
+            <h2>Proses Produksi</h2>
+            <p>Kami menerapkan standar tinggi dalam setiap tahap produksi</p>
+            
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3>Desain & Perencanaan</h3>
+                    <p>Proses dimulai dengan desain produk yang detail dan perencanaan material</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3>Pengadaan Material</h3>
+                    <p>Material dipilih dari pemasok terpercaya dengan kualitas terbaik</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3>Proses Produksi</h3>
+                    <p>Produksi dilakukan dengan mesin-mesin berteknologi modern</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h3>Quality Control</h3>
+                    <p>Produk melalui pemeriksaan ketat sebelum dikirim ke pelanggan</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Klien dihapus -->
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Hubungi Kami</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Informasi Kontak</h3>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>Jl. Perkebunan Ds. Kidul Kecamatan Cileungsi, Kabupaten Bogor Indonesia</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <p>021- 8230538</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>http://www.ptsamick.com</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <p>Senin - Jumat: 07.00 - 16.00 WIB</p>
+                    </div>
+                    
+                    <!-- Google Maps tetap ada & responsif -->
+                    <div class="map-responsive">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.833659655717!2d106.96267287355731!3d-6.415414062737972!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6995367aefb8b5%3A0x75cf4fcf4edb3fb1!2sPT%20Samick%20Indonesia%20Musical%20Instrument%20Manufacturing!5e0!3m2!1sid!2sid!4v1755225372844!5m2!1sid!2sid" 
+                            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="user_name" placeholder="Nama Lengkap" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="user_email" placeholder="Alamat Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="user_phone" placeholder="Nomor Telepon">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Pesan Anda" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo">
+                        <h1>SAMICK</h1>
+                        <span>PRODUKSI</span>
+                    </div>
+                    <p>Perusahaan manufaktur komponen industri berkualitas tinggi dengan standar internasional.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Tautan Cepat</h3>
+                    <ul>
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#about">Tentang Kami</a></li>
+                        <li><a href="#products">Produk</a></li>
+                        <li><a href="#process">Proses</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Kontak</h3>
+                    <p><i class="fas fa-map-marker-alt"></i>Jl. Perkebunan Ds. Kidul Kecamatan Cileungsi, Kabupaten Bogor Indonesia</p>
+                    <p><i class="fas fa-phone"></i> 021- 8230538</p>
+                    <p><i class="fas fa-envelope"></i> http://www.ptsamick.com</p>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 1992 PT. Samick Indonesia. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
